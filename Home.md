@@ -12,7 +12,7 @@
 - Modal组件: [react-rayr-modal](https://github.com/rayrcoder/react-rayr-modal)
 - Pagination组件: [react-rayr-pagination](https://github.com/rayrcoder/react-rayr-pagination)
 - Tab组件: [react-rayr-tab](https://github.com/rayrcoder/react-rayr-tab)
-- Toggle组件: [react-rayr-toggle](https://github.com/rayrcoder/react-rayr-tab)
+- Toggle组件: [react-rayr-toggle](https://github.com/rayrcoder/react-rayr-toggle)
 
 ## 版本信息(Changelog)
 
@@ -39,7 +39,7 @@
 ----
 ### 版本：0.0.14(2018-05-14)
 #### 添加
-* 添加toggle组件：RayrToggle，组件地址：[react-rayr-toggle](https://github.com/rayrcoder/react-rayr-tab)
+* 添加toggle组件：RayrToggle，组件地址：[react-rayr-toggle](https://github.com/rayrcoder/react-rayr-toggle)
 ----
 ### 版本：0.0.13(2018-05-10)
 #### 添加
