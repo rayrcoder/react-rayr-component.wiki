@@ -13,8 +13,13 @@
 - Pagination组件: [react-rayr-pagination](https://github.com/rayrcoder/react-rayr-pagination)
 - Tab组件: [react-rayr-tab](https://github.com/rayrcoder/react-rayr-tab)
 - Toggle组件: [react-rayr-toggle](https://github.com/rayrcoder/react-rayr-toggle)
-
+- Tooltip组件: [react-rayr-tooltip](https://github.com/rayrcoder/react-rayr-tooltip)
 ## 版本信息(Changelog)
+
+----
+### 版本：0.0.19(2018-05-28)
+#### 添加
+* 添加tooltip组件：RayrTooltip，组件地址：[RayrTooltip](https://github.com/rayrcoder/react-rayr-tooltip)
 
 ----
 ### 版本：0.0.18(2018-05-23)
