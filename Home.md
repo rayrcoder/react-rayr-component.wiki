@@ -17,6 +17,11 @@
 ## 版本信息(Changelog)
 
 ----
+### 版本：0.0.20(2018-07-13)
+#### 优化
+* 优化RayrImgview组件，增加图片加载中和加载失败的提示，以达到友好的用户提示。
+
+----
 ### 版本：0.0.19(2018-05-28)
 #### 添加
 * 添加tooltip组件：RayrTooltip，组件地址：[RayrTooltip](https://github.com/rayrcoder/react-rayr-tooltip)
